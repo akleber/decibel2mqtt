@@ -1,0 +1,7 @@
+#define WIFI_SSID ""
+#define WIFI_PASSWORD ""
+#define MQTT_SERVER "mosquitto"
+#define MQTT_CLIENT_NAME "decibel"
+#define MQTT_TOPIC_DB "decibel-sensor/db"
+#define MQTT_TOPIC_IPADDR "decibel-sensor/ipaddr"
+#define MQTT_TOPIC_MACADDR "decibel-sensor/macaddr"
